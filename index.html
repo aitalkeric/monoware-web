@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Monoware · 独立应用</title>
+  <meta name="description" content="Monoware 独立应用。探索全球电台 Atmo Radio、Emby 播放器 Lumo Player 和书摘应用 InkSays。">
+  <meta name="theme-color" content="#0a0a0c">
+  <link rel="canonical" href="https://monoware.cn/">
+  <link rel="icon" href="/assets/favicon.png" type="image/png">
+  <link rel="stylesheet" href="/assets/site.css?v=3">
+  <script src="/assets/exhibits.js?v=3" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">跳到内容</a>
+  <header class="site-header shell">
+    <a class="wordmark" href="/" aria-label="Monoware 首页">monoware<span>.</span></a>
+    <nav aria-label="主导航"><a href="#apps">应用</a><a href="mailto:aitalkeric@gmail.com">联系</a></nav>
+  </header>
+
+  <main class="shell" id="main">
+    <h1 class="sr-only">Monoware 独立应用</h1>
+
+    <section id="apps" class="exhibit" aria-label="Monoware 应用">
+      <nav class="selector" aria-label="选择应用">
+        <a id="tab-atmo" href="#atmo-radio"><img src="/assets/atmo-icon.webp" width="44" height="44" alt="">Atmo Radio</a>
+        <a id="tab-lumo" href="#lumo-player"><img src="/assets/lumo-icon.webp" width="44" height="44" alt="">Lumo Player</a>
+        <a id="tab-ink" href="#inksays"><img src="/assets/ink-icon.webp" width="44" height="44" alt="">InkSays</a>
+      </nav>
+
+      <div class="stage">
+        <canvas class="stage-light" width="240" height="144" aria-hidden="true"></canvas>
+        <article id="atmo-radio" class="panel atmo" aria-labelledby="atmo-title">
+          <div class="panel-copy">
+            <p class="label">全球直播电台</p>
+            <h2 id="atmo-title">Atmo <br>Radio</h2>
+            <p class="description">拖动地球，挑一个地方，听听那里此刻在播什么。</p>
+            <div class="actions">
+              <a class="button" href="/atmo-radio/" aria-label="了解 Atmo Radio">了解应用</a>
+              <a href="https://apps.apple.com/app/id6831518571" aria-label="在 App Store 查看 Atmo Radio">App Store</a>
+            </div>
+          </div>
+          <figure class="panel-art art-atmo" aria-label="Atmo Radio 地球浏览与国家索引">
+            <img class="screen-secondary" src="/assets/atmo-countries.webp" width="660" height="1435" alt="Atmo Radio 的国家和地区索引">
+            <img class="screen-primary" src="/assets/atmo-cover.webp" width="660" height="1435" alt="Atmo Radio 的收音机面板和电台地球" fetchpriority="high">
+          </figure>
+        </article>
+
+        <article id="lumo-player" class="panel lumo" aria-labelledby="lumo-title">
+          <div class="panel-copy">
+            <p class="label">个人影视库</p>
+            <h2 id="lumo-title">Lumo <br>Player</h2>
+            <p class="description">接上自己的 Emby 片库，从封面墙里挑一部今晚想看的电影。</p>
+            <div class="actions">
+              <a class="button" href="/lumo-player/" aria-label="了解 Lumo Player">了解应用</a>
+              <a href="https://apps.apple.com/app/id6835497397" aria-label="在 App Store 查看 Lumo Player">App Store</a>
+            </div>
+          </div>
+          <figure class="panel-art art-lumo" aria-label="Lumo Player 封面墙与影片详情">
+            <img class="screen-secondary" src="/assets/lumo-controls.webp" width="660" height="1435" alt="Lumo Player 的影片详情和播放控制">
+            <img class="screen-primary" src="/assets/lumo-cover.webp" width="660" height="1435" alt="Lumo Player 的黑色机身、影片详情和红色播放转盘">
+          </figure>
+        </article>
+
+        <article id="inksays" class="panel ink" aria-labelledby="ink-title">
+          <div class="panel-copy">
+            <p class="label">书摘阅读</p>
+            <h2 id="ink-title">InkSays</h2>
+            <p class="description">上滑翻到下一句。遇到想记住的那句，就把它收下来。</p>
+            <div class="actions">
+              <a class="button" href="/inksays/#try" aria-label="打开 InkSays 网页试读">网页试读</a>
+              <a href="/inksays/" aria-label="了解 InkSays">了解应用</a>
+            </div>
+          </div>
+          <figure class="panel-art art-ink" aria-label="InkSays 双语书页与分享模板">
+            <img class="screen-secondary" src="/assets/ink-sharing.webp" width="660" height="1435" alt="InkSays 的书摘分享模板">
+            <img class="screen-primary" src="/assets/ink-cover.webp" width="660" height="1435" alt="印着中英双语书摘的 InkSays 纸页">
+          </figure>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer shell">
+    <p class="origin">Monoware 得名于 <em lang="ja-Latn">mono no aware</em>。</p>
+    <a href="mailto:aitalkeric@gmail.com">联系工作室</a>
+  </footer>
+</body>
+</html>
